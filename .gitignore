@@ -1,0 +1,8 @@
+.lake/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.log
+POST_REVIEW*
+post_review*
